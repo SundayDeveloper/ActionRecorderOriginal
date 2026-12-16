@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\MainForm.cpp.obj.dt.obj",
+            "outputs": [
+                "Debug\\MainForm.cpp.obj.dt.module.json",
+                "Debug\\MainForm.cpp.obj.dt.d.json",
+                "Debug\\勤怠ぽちっと記録くん.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

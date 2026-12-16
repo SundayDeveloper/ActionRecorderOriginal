@@ -3,23 +3,20 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
 VisualStudioVersion = 18.13.12511.8
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "勤怠ぽちっと記録くん", "勤怠ぽちっとくん\勤怠ぽちっとくん.vcxproj", "{9869F8C5-23CF-454A-93FF-74A838A0AE0A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "勤怠ぽちっとくん", "勤怠ぽちっとくん\勤怠ぽちっとくん.csproj", "{9869F8C5-23CF-454A-93FF-74A838A0AE0A}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ソリューション項目", "ソリューション項目", "{E62A5F6C-97C3-4A68-854C-22DAF984006E}"
-	ProjectSection(SolutionItems) = preProject
-		.gitignore = .gitignore
-	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
-		Debug|Win32 = Debug|Win32
-		Release|Win32 = Release|Win32
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Debug|Win32.ActiveCfg = Debug|Win32
-		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Debug|Win32.Build.0 = Debug|Win32
-		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Release|Win32.ActiveCfg = Release|Win32
-		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Release|Win32.Build.0 = Release|Win32
+		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

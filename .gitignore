@@ -8,3 +8,5 @@
 *.dll
 *.pch
 *.log
+bin/
+obj/

@@ -3,16 +3,119 @@
   "WorkspaceRootPath": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E62A5F6C-97C3-4A68-854C-22DAF984006E}|\u30BD\u30EA\u30E5\u30FC\u30B7\u30E7\u30F3\u9805\u76EE{E62A5F6C-97C3-4A68-854C-22DAF984006E}|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{E62A5F6C-97C3-4A68-854C-22DAF984006E}|\u30BD\u30EA\u30E5\u30FC\u30B7\u30E7\u30F3\u9805\u76EE{E62A5F6C-97C3-4A68-854C-22DAF984006E}|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9869F8C5-23CF-454A-93FF-74A838A0AE0A}|\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{9869F8C5-23CF-454A-93FF-74A838A0AE0A}|\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9869F8C5-23CF-454A-93FF-74A838A0AE0A}|\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{9869F8C5-23CF-454A-93FF-74A838A0AE0A}|\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\.copilot\\plans\\plan-ccli-c-windows-forms.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\.copilot\\plans\\plan-ccli-c-windows-forms.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MardownSecureEdit"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\AssemblyInfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\AssemblyInfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3062DA8C-4BE7-8717-EC90-03A63B4D2A73}|..\\..\\..\\AppData\\Roaming\\Microsoft\\VisualStudio\\18.0_1b87e4f1\\SingleFileISense\\_sfi_06218733-FE95-49A8-9292-C5492D9E25A1_.vcxproj|C:\\USERS\\GANZ\\DOCUMENTS\\ACTIONRECORDERRENEWAL\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\STDAFX.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3062DA8C-4BE7-8717-EC90-03A63B4D2A73}|..\\..\\..\\AppData\\Roaming\\Microsoft\\VisualStudio\\18.0_1b87e4f1\\SingleFileISense\\_sfi_06218733-FE95-49A8-9292-C5492D9E25A1_.vcxproj|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\STDAFX.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\app.rc||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\app.rc||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\resource.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\resource.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\AssemblyInfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\resource.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\app.rc||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,65 +129,490 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:41:21.393Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.cpp",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.cpp",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:39:56.037Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": ".gitignore",
               "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\.gitignore",
               "RelativeDocumentMoniker": ".gitignore",
               "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\.gitignore",
               "RelativeToolTip": ".gitignore",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-16T19:58:23.177Z",
+              "WhenOpened": "2026-12-16T21:52:06.115Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "MainForm.h",
               "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.h",
               "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.h",
               "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.h",
               "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\MainForm.h",
-              "ViewState": "AgIAAJYBAAAAAAAAAAAAAKIBAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-16T19:40:46.659Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "RecordManager.cpp",
               "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.cpp",
               "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.cpp",
               "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.cpp",
               "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.cpp",
-              "ViewState": "AgIAAKUAAAAAAAAAAAAAAKUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAKMAAAAAAAAAAAA8wKUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-16T19:40:46.717Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             }
           ]
         },
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             },
             {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "plan-ccli-c-windows-forms.md",
+              "DocumentMoniker": "C:\\Users\\Ganz\\.copilot\\plans\\plan-ccli-c-windows-forms.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\.copilot\\plans\\plan-ccli-c-windows-forms.md",
+              "ToolTip": "C:\\Users\\Ganz\\.copilot\\plans\\plan-ccli-c-windows-forms.md",
+              "RelativeToolTip": "..\\..\\..\\.copilot\\plans\\plan-ccli-c-windows-forms.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-16T21:56:38.858Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "plan-ccli-c-windows-forms.md [\u30D7\u30EC\u30D3\u30E5\u30FC]",
+              "DocumentMoniker": "C:\\Users\\Ganz\\.copilot\\plans\\plan-ccli-c-windows-forms.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\.copilot\\plans\\plan-ccli-c-windows-forms.md",
+              "ToolTip": "C:\\Users\\Ganz\\.copilot\\plans\\plan-ccli-c-windows-forms.md [\u30D7\u30EC\u30D3\u30E5\u30FC]",
+              "RelativeToolTip": "..\\..\\..\\.copilot\\plans\\plan-ccli-c-windows-forms.md [\u30D7\u30EC\u30D3\u30E5\u30FC]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-16T21:55:37.322Z",
+              "EditorCaption": " [\u30D7\u30EC\u30D3\u30E5\u30FC]",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RecordManager.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.cpp",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:54:32.681Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:54:32.986Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RecordManager.h",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.h",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.h",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\RecordManager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-16T21:54:33.044Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "resource.h",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\resource.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\resource.h",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\resource.h",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\resource.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-16T21:54:32.634Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MainForm.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.cpp",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:54:32.5Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "app.rc",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\app.rc",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\app.rc",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\app.rc",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\app.rc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-16T21:54:33.156Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "stdafx.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.cpp",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:54:33.1Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2026-12-16T21:54:32.32Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AssemblyInfo.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\AssemblyInfo.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\AssemblyInfo.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\AssemblyInfo.cpp",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\AssemblyInfo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:54:32.198Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "stdafx.h",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.h",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.h",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\stdafx.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-16T21:54:32.725Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2026-12-16T21:54:32.043Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MainForm.h",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.h",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.h",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\MainForm.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-16T21:54:32.554Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "resource.h",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\resource.h",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\resource.h",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\resource.h",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\resource.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-16T21:54:31.697Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InputDateTimeForm.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.cpp",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:54:32.459Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "app.rc",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\app.rc",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\app.rc",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\app.rc",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\app.rc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-16T21:54:31.593Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InputDateTimeForm.h",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.h",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.h",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.h",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-16T21:54:30.878Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "InputDateTimeForm.h",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.h",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.h",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\InputDateTimeForm.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-16T21:54:32.26Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InputDateTimeForm.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.cpp",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.cpp",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\InputDateTimeForm.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:54:30.794Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssemblyInfo.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\AssemblyInfo.cpp",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\AssemblyInfo.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\AssemblyInfo.cpp",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\AssemblyInfo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:54:30.693Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-16T21:53:49.952Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "stdafx.h",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.h",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.h",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.h",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-16T21:54:31.478Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "stdafx.cpp",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.cpp",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.cpp",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.cpp",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\stdafx.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T21:54:31.347Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RecordManager.h",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.h",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.h",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.h",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\RecordManager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-16T21:54:31.255Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj.filters",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-16T21:53:49.8Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "DocumentMoniker": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "ToolTip": "C:\\Users\\Ganz\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1445453561\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000698|",
+              "WhenOpened": "2026-12-16T21:53:47.738Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "DocumentMoniker": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "RelativeDocumentMoniker": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "ToolTip": "C:\\Users\\Ganz\\Documents\\ActionRecorderRenewal\\\u52E4\u6020\u307D\u3061\u3063\u3068\u8A18\u9332\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "RelativeToolTip": "\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093\\\u52E4\u6020\u307D\u3061\u3063\u3068\u304F\u3093.vcxproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000698|",
+              "WhenOpened": "2026-12-16T21:53:47.432Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4e2b6c7d-8a1f-4b53-9c2e-6d0f3a5b7e91}"
             }
           ]
         },
