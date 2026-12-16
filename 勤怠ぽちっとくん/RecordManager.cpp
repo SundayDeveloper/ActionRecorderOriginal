@@ -286,7 +286,7 @@ Void RecordManager::LoadEventFile(String^ filename)
 //		this->AddEvent(ParseLine(sr->ReadLine()));
 	}
 
-	sr->Close();
+sr->Close();
 }
 
 RecordManager::Event^ RecordManager::ParseLine(String ^line)

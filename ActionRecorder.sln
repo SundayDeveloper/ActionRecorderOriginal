@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Express 2013 for Windows Desktop
-VisualStudioVersion = 12.0.31101.0
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12511.8 oobstable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LibDevelop", "LibDevelop\LibDevelop.vcxproj", "{C6FA4C34-333A-481A-B776-FE2A721BE853}"
 EndProject
@@ -11,7 +11,12 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ActionRecorder", "ActionRec
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CoreLib", "CoreLib\CoreLib.vcxproj", "{4803B80C-EF56-4DA4-B9B3-584404E31871}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "勤怠ぽちっとくん", "勤怠ぽちっとくん\勤怠ぽちっとくん.vcxproj", "{9869F8C5-23CF-454A-93FF-74A838A0AE0A}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "勤怠ぽちっと記録くん", "勤怠ぽちっとくん\勤怠ぽちっとくん.vcxproj", "{9869F8C5-23CF-454A-93FF-74A838A0AE0A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ソリューション項目", "ソリューション項目", "{E62A5F6C-97C3-4A68-854C-22DAF984006E}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -42,5 +47,8 @@ Global
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45E39AAD-8DB7-4B9C-9555-4038D7B6225E}
 	EndGlobalSection
 EndGlobal

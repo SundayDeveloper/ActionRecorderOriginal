@@ -1,0 +1,8 @@
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\GUIDevelop\Release\GUIDevelop.vcxproj.AssemblyReference.cache
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\GUIDevelop\Release\GUIDevelop.ContextMenuTest1.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\GUIDevelop\Release\GUIDevelop.InputControl.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\GUIDevelop\Release\GUIDevelop.SumUpControl.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\GUIDevelop\Release\GUIDevelop.ViewerComponent.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\GUIDevelop\Release\GUIDevelop.ViewerForm.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\GUIDevelop\Release\GUIDevelop.vcxproj.GenerateResource.cache
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\GUIDevelop\Release\GUIDevel.6E9889B8.Up2Date

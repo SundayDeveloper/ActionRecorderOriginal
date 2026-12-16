@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\ganz\\documents\\actionrecorderrenewal\\actionrecorderoriginal\\勤怠ぽちっとくん\\recordmanager.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\ganz\\documents\\actionrecorderrenewal\\actionrecorderoriginal\\勤怠ぽちっとくん\\recordmanager.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

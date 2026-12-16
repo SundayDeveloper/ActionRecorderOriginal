@@ -1,0 +1,10 @@
+*.vsidx
+*.tlog
+*.obj
+*.cache
+*.exe
+*.metagen
+*.pdb
+*.dll
+*.pch
+*.log

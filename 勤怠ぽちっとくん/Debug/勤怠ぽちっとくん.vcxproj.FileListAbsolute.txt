@@ -1,0 +1,4 @@
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\勤怠ぽちっとくん\Debug\勤怠ぽちっとくん.vcxproj.AssemblyReference.cache
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\勤怠ぽちっとくん\Debug\勤怠ぽちっとくん.InputDateTimeForm.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\勤怠ぽちっとくん\Debug\勤怠ぽちっとくん.MainForm.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\勤怠ぽちっとくん\Debug\勤怠ぽちっとくん.vcxproj.GenerateResource.cache
