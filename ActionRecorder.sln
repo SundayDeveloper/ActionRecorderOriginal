@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Express 2013 for Windows Desktop
+VisualStudioVersion = 12.0.31101.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LibDevelop", "LibDevelop\LibDevelop.vcxproj", "{C6FA4C34-333A-481A-B776-FE2A721BE853}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GUIDevelop", "GUIDevelop\GUIDevelop.vcxproj", "{E3F05E0B-597B-43C3-8013-4B77BC974F81}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ActionRecorder", "ActionRecorder\ActionRecorder.vcxproj", "{CEEEA4D4-EDB7-4BE0-8568-BAE090C19C82}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CoreLib", "CoreLib\CoreLib.vcxproj", "{4803B80C-EF56-4DA4-B9B3-584404E31871}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "勤怠ぽちっとくん", "勤怠ぽちっとくん\勤怠ぽちっとくん.vcxproj", "{9869F8C5-23CF-454A-93FF-74A838A0AE0A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6FA4C34-333A-481A-B776-FE2A721BE853}.Debug|Win32.ActiveCfg = Debug|Win32
+		{C6FA4C34-333A-481A-B776-FE2A721BE853}.Debug|Win32.Build.0 = Debug|Win32
+		{C6FA4C34-333A-481A-B776-FE2A721BE853}.Release|Win32.ActiveCfg = Release|Win32
+		{C6FA4C34-333A-481A-B776-FE2A721BE853}.Release|Win32.Build.0 = Release|Win32
+		{E3F05E0B-597B-43C3-8013-4B77BC974F81}.Debug|Win32.ActiveCfg = Debug|Win32
+		{E3F05E0B-597B-43C3-8013-4B77BC974F81}.Debug|Win32.Build.0 = Debug|Win32
+		{E3F05E0B-597B-43C3-8013-4B77BC974F81}.Release|Win32.ActiveCfg = Release|Win32
+		{E3F05E0B-597B-43C3-8013-4B77BC974F81}.Release|Win32.Build.0 = Release|Win32
+		{CEEEA4D4-EDB7-4BE0-8568-BAE090C19C82}.Debug|Win32.ActiveCfg = Debug|Win32
+		{CEEEA4D4-EDB7-4BE0-8568-BAE090C19C82}.Debug|Win32.Build.0 = Debug|Win32
+		{CEEEA4D4-EDB7-4BE0-8568-BAE090C19C82}.Release|Win32.ActiveCfg = Release|Win32
+		{CEEEA4D4-EDB7-4BE0-8568-BAE090C19C82}.Release|Win32.Build.0 = Release|Win32
+		{4803B80C-EF56-4DA4-B9B3-584404E31871}.Debug|Win32.ActiveCfg = Debug|Win32
+		{4803B80C-EF56-4DA4-B9B3-584404E31871}.Debug|Win32.Build.0 = Debug|Win32
+		{4803B80C-EF56-4DA4-B9B3-584404E31871}.Release|Win32.ActiveCfg = Release|Win32
+		{4803B80C-EF56-4DA4-B9B3-584404E31871}.Release|Win32.Build.0 = Release|Win32
+		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Debug|Win32.ActiveCfg = Debug|Win32
+		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Debug|Win32.Build.0 = Debug|Win32
+		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Release|Win32.ActiveCfg = Release|Win32
+		{9869F8C5-23CF-454A-93FF-74A838A0AE0A}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
