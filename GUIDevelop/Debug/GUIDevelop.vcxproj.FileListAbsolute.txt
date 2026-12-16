@@ -1,0 +1,8 @@
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\GUIDevelop\Debug\GUIDevelop.vcxproj.AssemblyReference.cache
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\GUIDevelop\Debug\GUIDevelop.ContextMenuTest1.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\GUIDevelop\Debug\GUIDevelop.InputControl.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\GUIDevelop\Debug\GUIDevelop.SumUpControl.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\GUIDevelop\Debug\GUIDevelop.ViewerComponent.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\GUIDevelop\Debug\GUIDevelop.ViewerForm.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\GUIDevelop\Debug\GUIDevelop.vcxproj.GenerateResource.cache
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\GUIDevelop\Debug\GUIDevel.6E9889B8.Up2Date

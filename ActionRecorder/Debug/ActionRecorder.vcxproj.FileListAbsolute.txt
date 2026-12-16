@@ -1,0 +1,4 @@
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\ActionRecorder\Debug\ActionRecorder.vcxproj.AssemblyReference.cache
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\ActionRecorder\Debug\ActionRecorder.MainForm.resources
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\ActionRecorder\Debug\ActionRecorder.vcxproj.GenerateResource.cache
+C:\Users\Ganz\Documents\ActionRecorderRenewal\勤怠ぽちっと記録くん\ActionRecorder\Debug\ActionRe.CE794825.Up2Date
