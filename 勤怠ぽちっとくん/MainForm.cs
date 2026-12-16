@@ -293,7 +293,7 @@ namespace TimerRecorder
                 }
             }
 
-            string eventFilename = "event" + now.ToString("yyyyMMdd") + ".txt";
+            string eventFilename = "eventdata" + now.ToString("yyyyMMdd") + ".txt";
             rm.SaveEventFile(eventFilename);
 
             MoveToDataDirectory(summaryFilename, now);

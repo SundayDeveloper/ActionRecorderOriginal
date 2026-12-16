@@ -1,4 +1,0 @@
-C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\ActionRecorder\Release\ActionRecorder.vcxproj.AssemblyReference.cache
-C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\ActionRecorder\Release\ActionRecorder.MainForm.resources
-C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\ActionRecorder\Release\ActionRecorder.vcxproj.GenerateResource.cache
-C:\Users\Ganz\Documents\ActionRecorderRenewal\ActionRecorderOriginal\ActionRecorder\Release\ActionRe.CE794825.Up2Date
